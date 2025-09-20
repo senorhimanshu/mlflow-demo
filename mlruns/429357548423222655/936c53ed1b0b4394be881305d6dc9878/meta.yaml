@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/936c53ed1b0b4394be881305d6dc9878/artifacts
+end_time: 1758294347161
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: 936c53ed1b0b4394be881305d6dc9878
+run_name: blushing-pug-410
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758294344495
+status: 3
+tags: []
+user_id: senor

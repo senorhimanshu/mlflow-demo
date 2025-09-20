@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/e9a617ddb8324600a26a4d07564b7611/artifacts
+end_time: 1758289001245
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: e9a617ddb8324600a26a4d07564b7611
+run_name: secretive-midge-705
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758289000982
+status: 3
+tags: []
+user_id: senor

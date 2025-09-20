@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/ab599acdcc08409ca1503ec9165c6c32/artifacts
+end_time: 1758294860613
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: ab599acdcc08409ca1503ec9165c6c32
+run_name: wise-perch-240
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758294854999
+status: 3
+tags: []
+user_id: senor

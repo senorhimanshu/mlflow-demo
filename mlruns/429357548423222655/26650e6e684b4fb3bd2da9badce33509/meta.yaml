@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/26650e6e684b4fb3bd2da9badce33509/artifacts
+end_time: 1758295751428
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: 26650e6e684b4fb3bd2da9badce33509
+run_name: dashing-shrike-711
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758295746576
+status: 3
+tags: []
+user_id: senor

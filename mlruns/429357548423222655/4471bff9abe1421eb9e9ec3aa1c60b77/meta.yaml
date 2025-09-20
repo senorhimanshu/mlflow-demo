@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/4471bff9abe1421eb9e9ec3aa1c60b77/artifacts
+end_time: 1758295370819
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: 4471bff9abe1421eb9e9ec3aa1c60b77
+run_name: bold-cow-849
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758295365433
+status: 3
+tags: []
+user_id: senor

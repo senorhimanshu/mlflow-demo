@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/e07f7dc6f8324a7181b575c2904e2c29/artifacts
+end_time: 1758292772667
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: e07f7dc6f8324a7181b575c2904e2c29
+run_name: abundant-snipe-70
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758292769851
+status: 3
+tags: []
+user_id: senor

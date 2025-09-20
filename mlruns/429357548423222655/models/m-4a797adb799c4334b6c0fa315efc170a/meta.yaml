@@ -1,0 +1,10 @@
+artifact_location: mlflow-artifacts:/429357548423222655/models/m-4a797adb799c4334b6c0fa315efc170a/artifacts
+creation_timestamp: 1758295366069
+experiment_id: '429357548423222655'
+last_updated_timestamp: 1758295370765
+model_id: m-4a797adb799c4334b6c0fa315efc170a
+model_type: ''
+name: decision_tree_model
+source_run_id: 4471bff9abe1421eb9e9ec3aa1c60b77
+status: 2
+status_message: null

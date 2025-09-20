@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/2b0e744e17ee415cbd5d4620a42d7fec/artifacts
+end_time: 1758294476711
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: 2b0e744e17ee415cbd5d4620a42d7fec
+run_name: masked-wolf-347
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758294476021
+status: 3
+tags: []
+user_id: senor

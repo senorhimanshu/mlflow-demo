@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/b8d9c5d5b88242a795c080937aebdc7c/artifacts
+end_time: 1758291270493
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: b8d9c5d5b88242a795c080937aebdc7c
+run_name: himanshu-1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758291270405
+status: 3
+tags: []
+user_id: senor

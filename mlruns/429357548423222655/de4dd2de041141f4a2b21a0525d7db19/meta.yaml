@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/429357548423222655/de4dd2de041141f4a2b21a0525d7db19/artifacts
+end_time: 1758292701508
+entry_point_name: ''
+experiment_id: '429357548423222655'
+lifecycle_stage: active
+run_id: de4dd2de041141f4a2b21a0525d7db19
+run_name: nervous-hen-641
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758292700999
+status: 4
+tags: []
+user_id: senor
